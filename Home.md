@@ -3,7 +3,7 @@
 ## Table des matières :
 
 ### Pour les utilisateurs :
-* Installation de l'OS .
+* [Installation de l'OS .](https://github.com/yannou000/WebOS-v2/wiki/Installation-de-l'OS)
 * Configuration .
 * Installation d'applications .
 
