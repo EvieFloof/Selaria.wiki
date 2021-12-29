@@ -4,7 +4,6 @@
 
 ### Pour les utilisateurs :
 * [Installation de l'OS .](https://github.com/yannou000/WebOS-v2/wiki/Installation-de-l'OS)
-* Configuration .
 * Installation d'applications .
 
 ### Pour les développeurs :
@@ -12,4 +11,4 @@
 * Modification de l'interface utilisateur .
 
 ### Autres :
-* Fonctionnalités à ajouter .# ## 
+* Fonctionnalités à ajouter .
