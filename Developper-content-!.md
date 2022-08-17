@@ -1,3 +1,24 @@
+# Créer des applications pour Selaria !
+Dans cette catégorie je vais vous apprendre a créer des applications ! Pour commencer , créez un fichier nommé : `NomDeVotreApplication.html` dans de dossier Apps !
+> Remarque : Les fichiers de code comme le script JS ou le style CSS doivent être mis dans le dossier `ressources\Software`` !
+## Code de base
+Ici est présent le code à mettre sur votre application pour pouvoir commencer à développer dans de meilleures conditions :
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="../ressources/System/Software/MessageHandlerSoftware.js"></script>
+    <link rel="stylesheet" href="../apps UI/ui.css">
+</head>
+<body>
+</body>
+<script>
+</script>
+</html>
+```
 # Parler avec l'API de Selaria !
 ## Envoyer et recevoir les requêtes !
 Selaria utilise le système de message de Javascript pour discuter avec les applications !
