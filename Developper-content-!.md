@@ -38,6 +38,7 @@ parent.postMessage(`
 "UUID": "UUID de l'application !",
 `)
 ```
+> Remarque : Votre UUID se trouve dans la variable SoftwareUUID !
 Et voilà , c'est aussi simple !
 ## Les différentes actions et requêtes possibles !
 | Actions | Arguments requis         | Description                     
