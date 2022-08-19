@@ -59,3 +59,35 @@ Les nombre affichés ont différentes significations dont :
 2 |
 3 | Autorisation du système non accordée !
 ```
+# Accéder au système de fichiers de Selaria !
+## Par l'API simplifié !
+
+* Important : L'API utilisé ne prend pas en charge les liens relatifs !
+
+### Initialisation !
+
+Initialiser le système de fichiers : `var FileSystem = new parent.Sfs("Selaria");` !
+> Remarque : Vous pouvez changer la valeur "Selaria" pour créer un nouveau système de fichier !
+
+### Manipulation des fichiers !
+
+Créer un fichier ( Nommé "Test.json" ) : `FileSystem.CreateFile("Test.json");` !
+
+Lire un fichier ( Nommé "Test.json" ) : `FileSystem.ReadFile("Test.json");` !
+> Remarque : Exemple : Pour afficher le fichier dans la console : `console.log(FileSystem.ReadFile("Test.json"));`
+
+Pour écrire (`{'Test !' : true}`) dans un fichier ( Nommé "Test.json" ) : `FileSystem.WriteFile("Test.json", "{'Test !' : true}");`
+
+### Manipulation des dossiers !
+
+Créer un dossier ( Nommé "Test" ) : `FileSystem.CreateFolder("Test");`
+
+Supprimer un dossier ( Nommé "Test" ) : `FileSystem.DeleteFolder("Test");` 
+
+Lire le contenu d'un dossier ( Nommé "Test" ) : `FileSystem.ListFolder("Test");`
+> Remarque : Exemple : Pour afficher le contenu dans la console : `console.log(FileSystem.ListFolder("Test"));`
+
+### Extraire des informations !
+
+Afficher les informations d'un dossier ou d'un fichier ( Nommé "Test" ) : `FileSystem.Informations("Test");`
+> Remarque : Exemple : Pour afficher les informations dans la console : `console.log(FileSystem.Informations("Test"));`
