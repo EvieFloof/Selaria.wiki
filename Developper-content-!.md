@@ -11,6 +11,7 @@ Ici est présent le code à mettre sur votre application pour pouvoir commencer 
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script src="../ressources/System/Software/MessageHandlerSoftware.js"></script>
+    <script src="../ressources/System/API/FileSystemAPI.js"></script>
     <link rel="stylesheet" href="../apps UI/ui.css">
 </head>
 <body>
