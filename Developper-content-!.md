@@ -11,7 +11,6 @@ Ici est présent le code à mettre sur votre application pour pouvoir commencer 
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script src="../ressources/System/Software/MessageHandlerSoftware.js"></script>
-    <script src="../ressources/System/API/FileSystemAPI.js"></script>
     <link rel="stylesheet" href="../apps UI/ui.css">
 </head>
 <body>
@@ -65,30 +64,25 @@ Les nombre affichés ont différentes significations dont :
 
 * Important : L'API utilisé ne prend pas en charge les liens relatifs !
 
-### Initialisation !
-
-Dans le script JS : `var FileSystem = new parent.Sfs("Selaria");` !
-> Remarque : Vous pouvez changer la valeur "Selaria" pour créer un nouveau système de fichier !
-
 ### Manipulation des fichiers !
 
-Créer un fichier ( Nommé "Test.json" ) : `FileSystem.CreateFile("Test.json");` !
+Créer un fichier ( Nommé "Test.json" ) : `parent.CreateFile("Test.json");` !
 
-Lire un fichier ( Nommé "Test.json" ) : `FileSystem.ReadFile("Test.json");` !
-> Remarque : Exemple : Pour afficher le fichier dans la console : `console.log(FileSystem.ReadFile("Test.json"));`
+Lire un fichier ( Nommé "Test.json" ) : `parent.ReadFile("Test.json");` !
+> Remarque : Exemple : Pour afficher le fichier dans la console : `console.log(parent.ReadFile("Test.json"));`
 
-Pour écrire (`{'Test !' : true}`) dans un fichier ( Nommé "Test.json" ) : `FileSystem.WriteFile("Test.json", "{'Test !' : true}");`
+Pour écrire (`{'Test !' : true}`) dans un fichier ( Nommé "Test.json" ) : `parent.WriteFile("Test.json", "{'Test !' : true}");`
 
 ### Manipulation des dossiers !
 
-Créer un dossier ( Nommé "Test" ) : `FileSystem.CreateFolder("Test");`
+Créer un dossier ( Nommé "Test" ) : `parent.CreateFolder("Test");`
 
-Supprimer un dossier ( Nommé "Test" ) : `FileSystem.DeleteFolder("Test");` 
+Supprimer un dossier ( Nommé "Test" ) : `parent.DeleteFolder("Test");` 
 
-Lire le contenu d'un dossier ( Nommé "Test" ) : `FileSystem.ListFolder("Test");`
-> Remarque : Exemple : Pour afficher le contenu dans la console : `console.log(FileSystem.ListFolder("Test"));`
+Lire le contenu d'un dossier ( Nommé "Test" ) : `parent.ListFolder("Test");`
+> Remarque : Exemple : Pour afficher le contenu dans la console : `console.log(parent.ListFolder("Test"));`
 
 ### Extraire des informations !
 
-Afficher les informations d'un dossier ou d'un fichier ( Nommé "Test" ) : `FileSystem.Informations("Test");`
-> Remarque : Exemple : Pour afficher les informations dans la console : `console.log(FileSystem.Informations("Test"));`
+Afficher les informations d'un dossier ou d'un fichier ( Nommé "Test" ) : `parent.Informations("Test");`
+> Remarque : Exemple : Pour afficher les informations dans la console : `console.log(parent.Informations("Test"));`
