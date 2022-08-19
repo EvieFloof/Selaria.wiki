@@ -66,7 +66,9 @@ Les nombre affichés ont différentes significations dont :
 
 ### Initialisation !
 
-Initialiser le système de fichiers : `var FileSystem = new parent.Sfs("Selaria");` !
+Dans le fichier HTML : `<script src="../ressources/System/API/FileSystemAPI.js"></script>`
+
+Dans le script JS : `var FileSystem = new Sfs("Selaria");` !
 > Remarque : Vous pouvez changer la valeur "Selaria" pour créer un nouveau système de fichier !
 
 ### Manipulation des fichiers !
